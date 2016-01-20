@@ -1,0 +1,1 @@
+Acts like a knight in chess. Very dank
